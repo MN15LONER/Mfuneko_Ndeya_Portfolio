@@ -69,6 +69,12 @@ const CERTIFICATIONS = [
     issuer: "Commonwealth Bank · Forage",
     category: "Internship",
     file: "certifications/commonwealth-bank-virtual-internship.pdf"
+  },
+  {
+    title: "cPanel Professional Certification Exam",
+    issuer: "cPanel",
+    category: "Web Hosting",
+    file: "certifications/Mfuneko_Ndeya_cPanel Professional Certification Exam.pdf"
   }
 ];
 
