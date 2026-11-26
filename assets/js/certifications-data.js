@@ -71,10 +71,16 @@ const CERTIFICATIONS = [
     file: "certifications/commonwealth-bank-virtual-internship.pdf"
   },
   {
-    title: "cPanel Professional Certification Exam",
+    title: "cPanel Professional",
     issuer: "cPanel",
     category: "Web Hosting",
     file: "certifications/Mfuneko_Ndeya_cPanel Professional Certification Exam.pdf"
+  },
+  {
+    title: "cPanel & WHM System Administrator I",
+    issuer: "cPanel",
+    category: "Web Hosting",
+    file: "certifications/Mfuneko_Ndeya_cPanel & WHM System Administrator I Certification Exam.pdf"
   }
 ];
 
