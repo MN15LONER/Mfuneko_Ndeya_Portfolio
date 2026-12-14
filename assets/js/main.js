@@ -100,8 +100,9 @@ function renderCertifications(containerId) {
 
   el.innerHTML = CERTIFICATIONS.map((c, i) => {
     const action = c.file.toLowerCase().endsWith(".pdf") ? "View PDF →" : "View certificate →";
+    const href = c.file.split("/").map(encodeURIComponent).join("/");
     return `
-    <a href="${c.file}" target="_blank" rel="noopener noreferrer" class="cert-row reveal" style="transition-delay:${(i % 6) * 40}ms">
+    <a href="${href}" target="_blank" rel="noopener noreferrer" class="cert-row reveal" style="transition-delay:${(i % 6) * 40}ms">
       <div class="cert-meta">
         <span class="cert-category">${escapeHtml(c.category)}</span>
         <h3 class="cert-title">${escapeHtml(c.title)}</h3>
